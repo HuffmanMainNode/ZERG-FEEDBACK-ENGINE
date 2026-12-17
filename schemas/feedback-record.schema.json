@@ -118,5 +118,6 @@
     "interpretation",
     "privacy_classification",
     "disposition"
-  ]
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE/main/schemas/feedback-record.schema.json"
 }
