@@ -22,5 +22,6 @@
     "example-task-01"
   ],
   "disposition": "NEEDS_CLARIFICATION",
-  "verification_refs": []
+  "verification_refs": [],
+  "schema_version": "0.1.0"
 }
