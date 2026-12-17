@@ -45,3 +45,8 @@ Voice, screen recordings, screenshots, and logs may contain personal data, crede
 ## Current status
 
 Workflow and data model proposal. No live recording, transcription, vision analysis, or automatic task creation capability is claimed.
+## Machine-readable feedback assets
+
+- [Feedback record schema](schemas/feedback-record.schema.json).
+- [Synthetic feedback example](examples/feedback-record.example.json).
+- [Architecture](docs/ARCHITECTURE.md), [repository descriptor](zerg-repository.json), [agent contract](AGENTS.md), and [LLM index](llms.txt).
